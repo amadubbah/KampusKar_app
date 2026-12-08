@@ -15,13 +15,12 @@ Kenema and the University of Makeni.
 
 | Name | Student ID | Role |
 |---|---|---|
-| [Member 1] | [ID] | [Role, e.g. Team leader, database] |
-| [Member 2] | [ID] | [Role, e.g. OOP classes] |
-| [Member 3] | [ID] | [Role, e.g. GUI] |
-| [Member 4] | [ID] | [Role, e.g. Testing] |
-| [Member 5] | [ID] | [Role, e.g. Documentation] |
-
-Lecturer: [Lecturer name] | Limkokwing University of Creative Technology, Sierra Leone
+| John M.A Koroma | 90500 | Frontend Developer: PyQt6 interface (pages, forms, sign-in and theme) |
+| Amadu Borboh Bah  | 905005866| Model classes: inheritance, abstraction and encapsulation |
+| Mohamed Alpha Dumbuya | 90500| Database layer: DatabaseConnection and repository classes (psycopg2) |
+| Zainab M. Jalloh | 90500 | Testing: unit tests and end-to-end checks |
+| Princess S. Turay | 90500| Documentation: README, report and presentation |
+Lecturer: Mr. Amadu Kamara | Limkokwing University of Creative Technology, Sierra Leone
 
 ## Features
 
