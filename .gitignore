@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+db_settings.json
+.venv/
+venv/
+.idea/
+.vscode/
+*.csv
