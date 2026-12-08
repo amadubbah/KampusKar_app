@@ -200,31 +200,28 @@ kampuskar-app/
 
 **Sign in**
 
-`[Add screenshot: login screen]`
+<img width="898" height="610" alt="WhatsApp Image 2026-12-07 at 8 11 28 AM (1)" src="https://github.com/user-attachments/assets/1e0aea1a-bfb6-48f1-9345-0dfc2667e848" />
+
 
 **Today (coordinator and administrator)**
 
-`[Add screenshot: Today page with the departure board]`
+<img width="1352" height="689" alt="WhatsApp Image 2026-12-07 at 8 19 05 AM (2)" src="https://github.com/user-attachments/assets/379d4026-6f05-46ed-a793-5397f48e4afe" />
+
 
 **Book a ride (passenger)**
 
-`[Add screenshot: fare cards and the matched driver card]`
+<img width="1364" height="691" alt="image" src="https://github.com/user-attachments/assets/af5f76c0-cb45-4a64-bd7a-21ae2e8681b0" />
 
-**Departures (shared rides)**
-
-`[Add screenshot: Departures page]`
 
 **Driver: My shift**
 
-`[Add screenshot: driver shift page with the current ride]`
+<img width="1330" height="684" alt="WhatsApp Image 2026-12-07 at 8 28 35 AM (2)" src="https://github.com/user-attachments/assets/d4692d86-8334-456c-97ac-3b8a8e768295" />
+
 
 **Money (three supply models)**
 
-`[Add screenshot: Money page]`
+<img width="1358" height="686" alt="WhatsApp Image 2026-12-07 at 8 30 02 AM (1)" src="https://github.com/user-attachments/assets/027d71c2-7e51-4afd-abd5-b60fd3d4fadf" />
 
-**Reports**
-
-`[Add screenshot: Pilot evaluation]`
 
 ## Digital Public Good alignment
 
