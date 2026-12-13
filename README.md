@@ -19,7 +19,7 @@ Kenema and the University of Makeni.
 | Amadu Borboh Bah  | 905005866| Model classes: inheritance, abstraction and encapsulation |
 | Mohamed Alpha Dumbuya | 90500| Database layer: DatabaseConnection and repository classes (psycopg2) |
 | Zainab M. Jalloh | 90500 | Testing: unit tests and end-to-end checks |
-| Princess S. Turay | 90500| Documentation: README, report and presentation |
+| Princess S. Turay | 905006326| Documentation: README, report and presentation |
 Lecturer: Mr. Amadu Kamara | Limkokwing University of Creative Technology, Sierra Leone
 
 ## Features
