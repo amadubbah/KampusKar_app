@@ -18,7 +18,7 @@ Kenema and the University of Makeni.
 | John M.A Koroma | 90500 | Frontend Developer: PyQt6 interface (pages, forms, sign-in and theme) |
 | Amadu Borboh Bah  | 905005866| Model classes: inheritance, abstraction and encapsulation |
 | Mohamed Alpha Dumbuya | 905004250| Database layer: DatabaseConnection and repository classes (psycopg2) |
-| Zainab M. Jalloh | 90500 | Testing: unit tests and end-to-end checks |
+| Zainab M. Jalloh | 905006306 | Testing: unit tests and end-to-end checks |
 | Princess S. Turay | 905006326| Documentation: README, report and presentation |
 Lecturer: Mr. Amadu Kamara | Limkokwing University of Creative Technology, Sierra Leone
 
